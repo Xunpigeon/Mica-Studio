@@ -8,7 +8,7 @@ if ! xcode-select -p >/dev/null 2>&1; then
 fi
 A="dist/Mica Studio.app"
 mkdir -p "$A/Contents/MacOS" "$A/Contents/Resources" dist/Mica.iconset
-cp ../index.html "$A/Contents/Resources/"
+cp ../app.html "$A/Contents/Resources/index.html"
 cat > "$A/Contents/Info.plist" <<'END'
 <?xml version="1.0" encoding="UTF-8"?>
 <plist version="1.0"><dict>
@@ -16,8 +16,8 @@ cat > "$A/Contents/Info.plist" <<'END'
 <key>CFBundleIdentifier</key><string>top.xunpigeon.mica</string>
 <key>CFBundleExecutable</key><string>Mica</string>
 <key>CFBundleIconFile</key><string>Mica</string>
-<key>CFBundleVersion</key><string>2</string>
-<key>CFBundleShortVersionString</key><string>0.2.0</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleShortVersionString</key><string>0.2.1</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>LSMinimumSystemVersion</key><string>13.0</string>

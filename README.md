@@ -1,13 +1,13 @@
 # Mica Studio
-Windows x64 绘画客户端、单文件 Web 编辑器与官网。0.2 预览版。
+Windows x64 绘画客户端、单文件 Web 编辑器与官网。0.2.1 预览版。
 
 ## 同步开发
-直接编辑根目录 index.html。浏览器可直接打开该文件。Windows 应用把同一文件嵌入 EXE，修改后需要重新编译。site/ 只存放官网和界面截图。不要把用户草稿、服务器配置或凭据加入仓库。
+直接编辑根目录 index.html。浏览器可直接打开该文件。运行 python make_app.py 生成独立端 app.html，然后重新编译 Windows、Android 或 Mac 应用。site/ 只存放官网和界面截图。不要把用户草稿、服务器配置或凭据加入仓库。
 
 Windows 上安装 .NET 10 SDK 和 WebView2 Runtime，在仓库目录运行 build.cmd，输出见 dist。用户数据位于 %LOCALAPPDATA%/MicaStudio，Recovery.mica 是共用的一份最新恢复快照，重要作品请另存。支持 Ctrl+O、Ctrl+Shift+S、F11。命令行可传入一个 .mica 文件路径。
   
 ## 范围
-画笔栅格化仍使用 Canvas 2D。PSD 读取普通像素层，Procreate 读取内嵌预览。Toy 关注关系由宿主验证，独立客户端离线时高级功能保持锁定。发布前在 Toy 里检查真实关注状态和触控笔。官网部署 site 目录，仅在 downloads.js 填写三端百度网盘分享链接。
+画笔栅格化仍使用 Canvas 2D。PSD 读取普通像素层，Procreate 读取内嵌预览。Toy 关注关系由宿主验证，独立客户端不含 Toy SDK，所有功能可离线使用。发布前在 Toy 里检查真实关注状态和触控笔。官网部署 site 目录，仅在 downloads.js 填写三端百度网盘分享链接。
 
 ## 其他平台
 Mac 构建见 Mac/README.txt。Windows 构建 Android 需 Python 3、JDK 17+ 和 Android SDK 35。运行 python Android/build.py <build-tools目录> <android.jar路径> <构建目录> <仓库外签名目录>，签名目录必须安全备份并在后续版本沿用。
