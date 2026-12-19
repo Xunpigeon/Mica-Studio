@@ -1,0 +1,6 @@
+Mica Studio Portable 0.2.1 · Windows x64
+
+解压整个文件夹到可写目录，运行 MicaStudio.exe。请勿在压缩包内直接运行。
+作品、笔刷与设置会保存在同级 Data 文件夹，移动或升级前请先退出程序并备份 Data。
+便携版与安装版的本地画廊各自独立，可以用 .mica 工程交换作品。
+需要 Microsoft Edge WebView2 Runtime。
