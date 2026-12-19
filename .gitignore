@@ -3,3 +3,8 @@ Desktop/obj/
 dist/
 *.user
 *.zip
+*.p12
+*.pass
+*.jks
+Android/assets/
+Mac/dist/

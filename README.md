@@ -7,4 +7,7 @@ Windows x64 绘画客户端、单文件 Web 编辑器与官网。0.2 预览版�
 Windows 上安装 .NET 10 SDK 和 WebView2 Runtime，在仓库目录运行 build.cmd，输出见 dist。用户数据位于 %LOCALAPPDATA%/MicaStudio，Recovery.mica 是共用的一份最新恢复快照，重要作品请另存。支持 Ctrl+O、Ctrl+Shift+S、F11。命令行可传入一个 .mica 文件路径。
   
 ## 范围
-画笔栅格化仍使用 Canvas 2D。PSD 读取普通像素层，Procreate 读取内嵌预览。Toy 关注关系由宿主验证，独立客户端离线时高级功能保持锁定。发布前在 Toy 里检查真实关注状态和触控笔。官网部署时把 Windows ZIP 放入 site 同级内容根目录，路径为 /MicaStudio-Win64.zip。
+画笔栅格化仍使用 Canvas 2D。PSD 读取普通像素层，Procreate 读取内嵌预览。Toy 关注关系由宿主验证，独立客户端离线时高级功能保持锁定。发布前在 Toy 里检查真实关注状态和触控笔。官网部署 site 目录，仅在 downloads.js 填写三端百度网盘分享链接。
+
+## 其他平台
+Mac 构建见 Mac/README.txt。Windows 构建 Android 需 Python 3、JDK 17+ 和 Android SDK 35。运行 python Android/build.py <build-tools目录> <android.jar路径> <构建目录> <仓库外签名目录>，签名目录必须安全备份并在后续版本沿用。
