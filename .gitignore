@@ -1,0 +1,5 @@
+Desktop/bin/
+Desktop/obj/
+dist/
+*.user
+*.zip
