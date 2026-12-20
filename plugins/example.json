@@ -1,0 +1,29 @@
+{
+  "name": "蓝色十字 · 示例",
+  "steps": [
+    {
+      "action": "layer",
+      "name": "十字参考"
+    },
+    {
+      "action": "color",
+      "color": "#568bea"
+    },
+    {
+      "action": "line",
+      "x": 24,
+      "y": 90,
+      "x2": 156,
+      "y2": 90,
+      "width": 3
+    },
+    {
+      "action": "line",
+      "x": 90,
+      "y": 24,
+      "x2": 90,
+      "y2": 156,
+      "width": 3
+    }
+  ]
+}

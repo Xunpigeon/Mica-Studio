@@ -17,7 +17,7 @@ cat > "$A/Contents/Info.plist" <<'END'
 <key>CFBundleExecutable</key><string>Mica</string>
 <key>CFBundleIconFile</key><string>Mica</string>
 <key>CFBundleVersion</key><string>3</string>
-<key>CFBundleShortVersionString</key><string>0.3.0</string>
+<key>CFBundleShortVersionString</key><string>0.4.0</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>LSMinimumSystemVersion</key><string>13.0</string>
