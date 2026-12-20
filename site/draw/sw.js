@@ -1,4 +1,4 @@
-const prefix='mica-studio-offline-',cacheName=prefix+'9a73942b015a39e9',home=self.registration.scope;
+const prefix='mica-studio-offline-',cacheName=prefix+'0bb9c627bc457e90',home=self.registration.scope;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName);
  const r=await fetch(home,{cache:self.registration.active?'reload':'force-cache'});

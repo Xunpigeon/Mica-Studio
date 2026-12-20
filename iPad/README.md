@@ -1,4 +1,4 @@
-# Mica Studio · iPad 0.4.1
+# Mica Studio · iPad 0.4.2
 
 1. 在 Mac 上完整解压，保留 app.html 和 iPad 文件夹的相对位置。安装 Xcode，打开 iPad/Mica.xcodeproj。
 2. 在 Xcode 设置的 Accounts 中登录 Apple 账号。选中 Mica target，进入 Signing & Capabilities，启用自动签名，选择自己的 Personal Team。如果标识已被占用，改成唯一的 Bundle Identifier，之后保持不变。

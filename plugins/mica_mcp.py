@@ -31,7 +31,7 @@ def dispatch(m):
     method=m["method"]
     if method=="initialize":
         v=m.get("params",{}).get("protocolVersion")
-        return {"protocolVersion":v if v in ("2024-11-05","2025-03-26","2025-06-18","2025-11-25") else "2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"mica","version":"0.4.1"}}
+        return {"protocolVersion":v if v in ("2024-11-05","2025-03-26","2025-06-18","2025-11-25") else "2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"mica","version":"0.4.2"}}
     if method=="ping":return {}
     if method=="tools/list":return {"tools":[tool]}
     if method=="tools/call" and m["params"]["name"]==tool["name"]:return execute(m["params"]["arguments"])
