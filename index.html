@@ -169,6 +169,72 @@ input[type=number]{background:#18181a;border:none;padding:8px;border-radius:6px;
 #panel.leftPanel .row:has(input[type=range]){display:grid;grid-template-columns:5.4em minmax(0,1fr) 34px;gap:5px}#panel.leftPanel .row input[type=range]{width:100%;max-width:100%}#panel.leftPanel{overflow-x:hidden}#panel.leftPanel input[type=range]{-webkit-user-drag:none}#panel.leftPanel .row small{font-variant-numeric:tabular-nums}#panel h4{font-size:12px;letter-spacing:.08em;color:#a0afbf;margin:16px 5px 6px}#panel .grid24,#panel .layerMenu,#panel .layerMenu details[open]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#panel .layerMenu details,#panel .layerMenu summary{grid-column:1/-1}#panel summary{padding:12px;cursor:pointer;color:#9acbff}#panel .grid24 button,#panel .layerMenu button{padding:10px 5px;font-size:14px;min-height:40px;border-radius:9px;background:#ffffff0e}#panel .grid24 button:hover,#panel .layerMenu button:hover,#panel .layerMenu button.on{background:#297ccc}#panel .help24{border-bottom:1px solid #80808044}#panel article{padding:0 12px 16px;line-height:1.8;font-size:14px}#panel .brush24{display:flex;align-items:center;border-radius:10px;margin:4px 0;position:relative;overflow:hidden;background:#ffffff07}#panel .brush24.current{background:#176bc2}#panel .brushMain{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;touch-action:pan-y;background:none}#panel .brushMain canvas{width:51%;height:34px}#panel .brushMain span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#panel .more24{background:none}#panel .quick24{display:flex;gap:4px;padding:4px;background:#303641}#panel .brush24 .quick24{position:absolute;right:43px}#panel .danger24{color:#ff9090}#panel .wide24,#panel .stroke24{width:100%;margin:7px 0;border-radius:9px;background:#15161b;padding:8px}#panel .colors24{display:flex;gap:3px}#panel .colors24 input{flex:1;min-width:0;height:34px}#panel .slot24{outline:2px solid white}#panel :is(.layerMenu,.brush24)[hidden],#place24 [hidden]{display:none!important}
 #place24{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;background:transparent;box-shadow:none;color:white;overflow:hidden}#place24::backdrop{background:transparent}#place24 canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}#place24 section{position:absolute;top:58px;right:12px;background:#22252afc;padding:12px;border-radius:16px;width:min(315px,94vw);box-shadow:0 8px 36px #0006;max-height:82dvh;overflow:auto}#place24 header,#place24 .fonts24,#place24 label{display:flex;position:static;align-items:center;justify-content:space-between;gap:6px;margin:5px 0;height:auto;background:none;padding:0;font-size:14px}#place24 textarea,#place24 select{background:#11151b;color:white;border:0;border-radius:8px;padding:9px;font-size:16px;user-select:text}#place24 textarea{width:100%;resize:vertical}#place24 select{width:49%}#place24 input[type=range]{flex:1;min-width:0;width:auto;writing-mode:horizontal-tb;transform:none}#place24 output{width:45px;text-align:right}#place24 button{padding:8px 12px}#place24 .primary{background:#1477e6}@media(max-width:700px){#place24 section{top:auto;bottom:8px;max-height:44dvh}}
 #panel[data-page="选区"] .grid24:first-of-type button::before{display:inline-block;margin-right:8px;color:#82caff;font-size:17px;content:"⌁"}#panel[data-page="选区"] .grid24:first-of-type button:nth-child(2)::before{content:"▭"}#panel[data-page="选区"] .grid24:first-of-type button:nth-child(3)::before{content:"◯"}#panel[data-page="选区"] .grid24:first-of-type button:nth-child(4)::before{content:"✦"}#panel .help24 article div{padding:9px 0;border-top:1px solid #ffffff10;color:#ced4df}#panel article b{color:white}#panel .layerMenu{background:#18191b;gap:4px;padding:7px;border-radius:14px}#panel .layerMenu details[open]{gap:1px;background:#ffffff08;border-radius:10px;overflow:hidden}#panel .layerMenu details button{font-size:13px;border-radius:0;padding:11px 4px;background:#292a2d}#panel .layerMenu summary{text-align:center;font-weight:600}#place24 section{top:64px}#place24 label[hidden]{display:none!important}@media(max-width:700px){#place24 section{top:auto}} .hud4,.ball4{position:fixed;z-index:90;background:#25262df7;color:white;box-shadow:0 9px 34px #0005;border:1px solid #ffffff1f;border-radius:17px;padding:8px;display:flex;align-items:center;gap:6px;font:14px system-ui;touch-action:none}.hud4{left:50%;transform:translateX(-50%);bottom:90px;max-width:90vw;white-space:nowrap;overflow:auto}.hud4 button,.ball4 button{padding:7px 12px;border-radius:11px;background:#ffffff12;color:white;flex-shrink:0}.hud4 button.on,.hud4 button:last-child{background:#256bda}.strip4{touch-action:pan-x}.strip4 canvas{background:#fff;border-radius:4px;vertical-align:middle;margin-right:5px}.ball4{top:95px;right:18px;width:166px;display:block}.ball4 div{display:flex;justify-content:space-between;align-items:center;cursor:move}.ball4 canvas,.ball4 input{width:100%;touch-action:none}.vrow4{background:#547ebb30;border-radius:12px}.vrow4 button{color:#9dc6fa!important}#panel .row.vrow4{display:flex}#panel .row.vrow4 button:first-child{flex:1}#panel .row.vrow4 button:last-child{min-width:55px}
+#cursorRing{border:0;box-shadow:none;border-radius:0;background:none;filter:drop-shadow(0 0 .8px #fff9) drop-shadow(0 1px 1px #0009);z-index:6}
+#panel:is([data-page="图层"],[data-page="渐变"],[data-page="调整"],[data-page="更多效果"]){background:#212227;color:#edeef1;border:1px solid #ffffff10;box-shadow:0 12px 42px #0005;padding:15px;border-radius:19px;font-size:14px}
+#panel h3{font-size:17px;letter-spacing:.04em}
+#panel h3 button{font-size:15px}
+#panel .top5,#panel .gradTypes,#panel .gradPresets{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#17181d;padding:4px;border-radius:12px;margin:10px 0}
+#panel .top5 button,#panel .gradTypes button,#panel .gradPresets button{padding:9px 0;font-weight:500;font-size:13px;border-radius:9px;background:#303138;color:#e2e5ea;min-width:0}
+#panel .gradTypes{grid-template-columns:repeat(5,1fr)}
+#panel .gradTypes button:before{content:'';display:block;width:24px;height:23px;margin:0 auto 6px;border-radius:6px;background:linear-gradient(110deg,#d2eaff,#41699b)}
+#panel .gradTypes button:nth-child(2):before{background:radial-gradient(#e6f7ff,#376096)}
+#panel .gradTypes button:nth-child(3):before{background:conic-gradient(#e6f7ff,#376096)}
+#panel .gradTypes button:nth-child(4):before{background:linear-gradient(90deg,#376096,#e6f7ff,#376096)}
+#panel .gradTypes button:nth-child(5):before{background:linear-gradient(45deg,#4269aa,transparent,#4269aa),linear-gradient(-45deg,#4269aa,#e6f7ff,#4269aa)}
+#panel :is(.top5,.gradTypes,.gradPresets) button.on{background:#294c72;color:#b6deff;box-shadow:inset 0 0 0 1px #76baff55}
+#panel .swipe5{position:relative;overflow:hidden;border-radius:12px;background:#18191e;margin:6px 0}
+#panel .swipe5 .layerLine{position:relative;margin:0;padding:5px 4px;background:#303137;border-radius:11px;gap:1px}
+#panel .swipe5 .layerLine.active{background:#234b75;box-shadow:inset 3px 0 #73bdff}
+#panel .swipe5 .layerLine button{font-size:14px;padding:6px;min-width:0}
+#panel .swipe5 .layerLine canvas{border-radius:6px;width:47px;height:37px}
+#panel .swipe5 .layerLine .visibility{font-size:18px}
+#panel .rail5{position:absolute;inset:0 0 0 auto;display:grid;grid-template-columns:repeat(3,56px);gap:3px;align-items:stretch;padding:3px 0}
+#panel .rail5 button{background:#41434c;border-radius:9px;padding:0;font-size:14px;color:white}
+#panel .rail5 button:nth-child(2){background:#286db2}
+#panel .rail5 button:last-child{background:#be424b}
+#panel .layerMenu{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ffffff10;border-radius:12px;padding:0;overflow:hidden;margin:5px 0 12px}
+#panel .layerMenu button,#panel .layerMenu details button{border-radius:0;min-width:0;background:#2a2b31;text-align:left;padding:11px 13px;font-size:14px;line-height:1.35;color:#e4e6eb}
+#panel .layerMenu details{display:block!important;margin:0;border-radius:0;padding:0;background:#24252a}
+#panel .layerMenu summary{font-size:14px;text-align:left;padding:12px 14px}
+#panel .layerMenu details[open] .more5{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#ffffff0e}
+#panel .layerMenu button:hover,#panel .layerMenu details button:hover,#panel .fxRow:hover{background:#354963}
+#panel .layerMenu button.on{color:#93cbff}
+#panel input[type=color]{appearance:none;-webkit-appearance:none;cursor:pointer;border:0!important;padding:0!important;width:32px;height:32px;flex:none;border-radius:50%;overflow:hidden;background:none;box-shadow:0 0 0 2px #131419,0 0 0 3px #ffffff20,0 2px 6px #0005}
+#panel input[type=color]::-webkit-color-swatch-wrapper{padding:0;border:0}
+#panel input[type=color]::-webkit-color-swatch{border:none;border-radius:50%}
+#panel input[type=color]::-moz-color-swatch{border:none;border-radius:50%}
+#panel .stop5{background:#2c2d33;border-radius:13px;padding:10px 13px;margin:9px 0}
+#panel .stop5 .row{margin:5px 0;gap:8px;font-size:13px}
+#panel .stop5 .row:first-child{justify-content:flex-start}
+#panel .stop5 b{flex:1;font:13px monospace;color:#c2c8d4}
+#panel .stop5 button{background:#ffffff0d;padding:6px 8px;color:#b4d8ff;font-size:13px}
+#panel .stop5 small{text-align:right;font-size:13px;color:#bcdaff}
+#panel .stop5 input[type=range]{width:100%;min-width:0;accent-color:#65b7fc}
+#panel .fxRow{background:#2d2e34;display:flex;align-items:center;justify-content:space-between;width:100%;font-size:15px;font-weight:500;padding:13px 15px;margin:2px 0;border-radius:8px}
+#panel .fxRow:after{content:'›';color:#999da8;font-size:18px}
+#panel h4{font-size:12px;letter-spacing:.08em;color:#a5adc0;margin:15px 4px 6px}
+.fxMeter{pointer-events:none;position:fixed;top:var(--top);left:0;width:100%;font:500 14px/40px system-ui;text-align:center;z-index:49;background:#1a1b20f5;color:#ededf0}
+.fxMeter:after{content:'';position:absolute;bottom:0;left:0;width:var(--pct);height:3px;background:#52adff}
+.fxControls{bottom:max(69px,env(safe-area-inset-bottom));gap:3px;touch-action:pan-x}
+.fxControls button{padding:10px 12px;font-size:14px}
+.fxControls button:disabled{opacity:.35}
+@media(max-width:540px){.fxControls button{padding:9px 6px;font-size:13px}.fxControls{max-width:98vw}}
+
+#panel .gradTypes button{display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:5px;white-space:nowrap;line-height:1.2}
+#panel .gradTypes button:before{margin:0}
+#panel[data-page="渐变"] .primary{justify-content:center;text-align:center}
+#panel .layerMenu button,#panel .layerMenu details button{justify-content:center}
+#panel .fxRow{line-height:20px;padding:11px 15px}
+#panel .layerLine input[type=color]{margin-right:9px}
+#panel button:disabled{opacity:.55}
+#panel .rail5 button:disabled{opacity:.5}
+#panel .stop5 .row:has(input[type=range]){grid-template-columns:4.5em minmax(0,1fr) 40px}
+#panel .stop5 .row:has(input[type=range]) small:after{content:'%'}
+#panel .layerMenu details summary{background:#24252a}
+@media(max-width:520px){#panel .top5 button,#panel .gradTypes button,#panel .gradPresets button{font-size:12px}}
+
+#ink i{border:0;box-shadow:0 0 0 2px #101115,0 0 0 3px #ffffff2b,inset 0 1px 2px #ffffff20}
+.dot.sel,#panel .slot24{outline:0;box-shadow:0 0 0 2px #17181c,0 0 0 3.5px #80bdff}
 </style>
 <div id="stage"><canvas id="paper"></canvas></div>
 <header><div class="group"><button id="back">画廊</button><button id="brand" title="操作"></button><button id="adjust" title="调整"></button><button id="select" title="选区 · 套索、矩形、椭圆"></button><button id="transform" title="变换"></button><button id="doc"></button></div><nav></nav><div class="group"><button id="layers" title="图层"></button><button id="ink" title="颜色"><i></i></button><button id="export" title="导出"></button></div></header>
@@ -399,9 +465,9 @@ let backing,mask,stroke=null,points=new Map(),gesture=null,space=false;
 function local(e){return {x:e.clientX,y:e.clientY-stage.getBoundingClientRect().top}}
 function world(p){let x=(p.x-X)/scale,y=(p.y-Y)/scale,c=Math.cos(angle),s=Math.sin(angle);return {x:x*c+y*s,y:y*c-x*s}}
 function stamp(x,y,p){stroke.dabIndex=0;dab(x,y,p);if(sym==='径向'){for(let j=1;j<8;j++){let t=j*Math.PI/4;dab(studio4.x+(x-studio4.x)*Math.cos(t)-(y-studio4.y)*Math.sin(t),studio4.y+(x-studio4.x)*Math.sin(t)+(y-studio4.y)*Math.cos(t),p)}}if(sym==='垂直'||sym==='四象')dab(2*studio4.x-x,y,p);if(sym==='水平'||sym==='四象')dab(x,2*studio4.y-y,p);if(sym==='四象')dab(2*studio4.x-x,2*studio4.y-y,p)}
-function dab(x,y,p){if(stroke.fluid)return warpDab(x,y,p);
-let s=stroke,g=s.g,[ink24,jit,low]=studio24.dynamics(s,x,y,p),d=+size.value*jit*(pressure?low+(1-low)*p:1),r=d/2;
-if(scatter){x+=scatter*d*(Math.random()-.5);y+=scatter*d*(Math.random()-.5)}g.globalAlpha=(flow&&s.pen?1-Math.pow(1-p,Math.min(1,Math.max(.04,spacing))):1)*(1-grain*Math.random());g.fillStyle=ink24;
+function dab(x,y,p,s=stroke){if(s.fluid)return warpDab(x,y,p);
+let g=s.g,[ink24,jit,low]=studio24.dynamics(s,x,y,p),d=+size.value*(s.preview?1:jit)*(pressure?low+(1-low)*p:1),r=d/2;
+if(scatter&&!s.preview){x+=scatter*d*(Math.random()-.5);y+=scatter*d*(Math.random()-.5)}g.globalAlpha=(flow&&s.pen?1-Math.pow(1-p,Math.min(1,Math.max(.04,spacing))):1)*(1-grain*Math.random());g.fillStyle=ink24;
 if(tool==='仿制'&&cloneOffset){g.save();g.beginPath();g.arc(x,y,r,0,7);g.clip();g.drawImage(s.before,cloneOffset.x,cloneOffset.y);g.restore()}else if(tip&&unlocked&&tool!=='涂抹'){dabTip(g,x,y,d,ink24);r=d*.72}else if(brush===5||brush===6){g.globalAlpha*=brush===5?.45:.85;for(let i=0;i<(brush===5?10:1);i++){let t=Math.random()*6.28,b=Math.random()*r*.88;g.beginPath();g.arc(x+Math.cos(t)*b,y+Math.sin(t)*b,r*(.01+.1*Math.random()),0,7);g.fill()}}
 else if(brush===7){g.beginPath();g.ellipse(x,y,r*.22,r,.35,0,7);g.fill()}
 else if(brush===8){g.globalAlpha*=.55;for(let i=-6;i<=6;i++)g.fillRect(x+i*r*.11,y+i*r*.1,Math.max(1,r*.085),Math.max(1,r*.22))}
@@ -415,7 +481,7 @@ if(a&&end&&Math.hypot(a.x-b.x,a.y-b.y)<.05)return;if(a){let k=end?1:1-smooth;b.x
 let n=Math.max(1,Math.ceil(Math.hypot(b.x-a.x,b.y-a.y)/(s.fluid?Math.max(.8,size.value*(pressure?.13+.87*Math.min(a.p,p):1)*.09):Math.max(.45,size.value*(pressure?.07+.93*Math.min(a.p,p):1)*spacing))));
 for(let i=1;i<=n;i++)stamp(a.x+(b.x-a.x)*i/n,a.y+(b.y-a.y)*i/n,a.p+(p-a.p)*i/n)}
 else stamp(b.x,b.y,p);s.last={...b,p};if(!s.frame)s.frame=requestAnimationFrame(()=>{s.frame=0;if(stroke===s)compose()})}
-function compose(cancel=false){let s=stroke,g=s.l.g;if(s.fluid&&!cancel){render();return}g.clearRect(0,0,W,H);g.drawImage(s.before,0,0);if(!cancel){g.save();clip(g);g.globalAlpha=alpha.value/100;if(s.isMask){
+function compose(cancel=false){let s=stroke,g=s.l.g;if(s.fluid&&!cancel){flushSmear(s);render();return}g.clearRect(0,0,W,H);g.drawImage(s.before,0,0);if(!cancel){g.save();clip(g);g.globalAlpha=alpha.value/100;if(s.isMask){
  let lum=(parseInt(color.slice(1,3),16)*.299+parseInt(color.slice(3,5),16)*.587+parseInt(color.slice(5,7),16)*.114)/255;
  let m=s.g;m.save();m.globalCompositeOperation='source-in';m.globalAlpha=1;m.fillStyle='white';m.fillRect(0,0,W,H);m.restore();
  g.globalCompositeOperation='destination-out';g.drawImage(m.canvas,0,0);g.globalCompositeOperation='lighter';g.globalAlpha*=tool==='橡皮'?0:lum;
@@ -626,10 +692,10 @@ function extra(k,btn,row,range,check,html){
  if(!selection)btn('画布上变换',()=>place24(null,L[idx]),'primary full');let a=0,x=100,y=100;btn('拖动移动图层或选区',()=>{selectTool('变换');toast('拖动画面移动，完成后点画笔')},'on full');let r=row();btn('水平翻转',()=>transform(0,0,-1,1),'sub',r);btn('垂直翻转',()=>transform(0,0,1,-1),'sub',r);btn('旋转 90°',()=>transform(0,0,1,1,90),'sub',r);
  range('角度',0,-180,180,v=>a=v);range('宽度 %',100,5,300,v=>x=v);range('高度 %',100,5,300,v=>y=v);
  btn('应用变换',()=>{transform(0,0,x/100,y/100,a);selectTool('画笔')},'primary full');html('<p>未选择区域时作用于当前图层，超出画布的部分会裁掉。</p>')}
- if(k==='调整'){
- btn('渐变填充',()=>openMenu('渐变'));html('<small>点效果名称，在画布左右滑动</small>');let filters={};for(let [t,key,val,max,unit] of [['亮度','brightness',100,200,'%'],['对比度','contrast',100,200,'%'],['饱和度','saturate',100,300,'%'],['色相','hue-rotate',0,360,'deg'],['高斯模糊','blur',0,40,'px'],['反相','invert',0,100,'%'],['复古暖调','sepia',0,100,'%']]) {let slider=range(t,val,0,max,v=>{filters[key]=key+'('+v+unit+')';preview.style.filter=Object.values(filters).join(' ')});let label=slider.previousSibling;label.textContent=t+' ↔';label.style.cssText='cursor:ew-resize;color:#85c6ff';label.onclick=()=>studio4.filter(t,key,+slider.value,max,unit)}
- let preview=canvas(300,Math.max(1,Math.min(220,Math.round(300*H/W))));preview.style='width:100%;object-fit:contain';preview.getContext('2d').drawImage(L[idx].c,0,0,preview.width,preview.height);panel.append(preview);
- btn('应用到当前图层',()=>{if(!('filter'in ctx))return toast('浏览器不支持图层滤镜');let src=canvas();src.getContext('2d').drawImage(L[idx].c,0,0);edit(g=>{g.clearRect(0,0,W,H);g.filter=preview.style.filter||'none';g.drawImage(src,0,0)});closeMenu()},'primary full')}
+
+
+
+
 
 }
 $('#drop').onclick=()=>selectTool('取色');
@@ -693,7 +759,7 @@ function studio(btn,range,html){
 let clipTemp;
 function composite(){
  let base;
- for(let l of L){if(studio4.film){if(l!==L[idx])continue;if(l.visible){ctx.globalAlpha=l.a;ctx.drawImage(maskedCanvas(l),0,0)}continue}if(!l.clipped)base=l;if(!l.visible)continue;let src=l.c;if(l.mask&&!l.maskHidden){if(!maskTemp||maskTemp.width!==W||maskTemp.height!==H)maskTemp=canvas();src=withMask(l,maskTemp)}
+ for(let l of L){if(studio4.film&&l!==L[idx])continue;l=studio4.preview(l);if(studio4.film){if(l.visible){ctx.globalAlpha=l.a;ctx.drawImage(maskedCanvas(l),0,0)}continue}if(!l.clipped)base=l;if(!l.visible)continue;let src=l.c;if(l.mask&&!l.maskHidden){if(!maskTemp||maskTemp.width!==W||maskTemp.height!==H)maskTemp=canvas();src=withMask(l,maskTemp)}
  if(l.clipped){if(!base?.visible)continue;if(!clipTemp||clipTemp.width!==W||clipTemp.height!==H)clipTemp=canvas();let g=clipTemp.getContext('2d');g.clearRect(0,0,W,H);g.drawImage(src,0,0);g.save();g.globalAlpha=base.a;g.globalCompositeOperation='destination-in';g.drawImage(maskedCanvas(base),0,0);g.restore();src=clipTemp}
  ctx.globalAlpha=l.a;ctx.globalCompositeOperation=l.mode;ctx.drawImage(src,0,0)}
 }
@@ -901,9 +967,24 @@ function hookLayer(b,vis,i,change){
  b.style.touchAction='pan-y';let start,skip=false,delay;
  function suppress(e){if(skip){skip=false;e.stopImmediatePropagation()}}
  b.addEventListener('click',suppress,true);vis.addEventListener('click',suppress,true);
- b.onpointerdown=e=>{skip=false;start={x:e.clientX,y:e.clientY};b.setPointerCapture(e.pointerId)};
- b.onpointerup=e=>{if(!start)return;let dx=e.clientX-start.x;if(Math.abs(dx)>55&&Math.abs(e.clientY-start.y)<30){skip=true;idx=i;if(dx>0)change(()=>L[i].alphaLock=!L[i].alphaLock);else{maskEdit=null;expandedLayer=L[i].c;showBlend=false;openMenu('图层',true);quickLayer24()}}start=null};
- b.addEventListener('touchstart',e=>{if(e.touches.length!==2)return;e.preventDefault();start=null;skip=true;let q=e.touches[0];layerTouch={x:q.clientX,y:q.clientY,t:performance.now(),i};clearTimeout(delay);delay=setTimeout(()=>{if(layerTouch){idx=i;layerTouch=null;selectPixels();closeMenu()}},540)},{passive:false});
+let face=b.parentElement,wrap=document.createElement('div'),rail=document.createElement('div'),wide=177
+ wrap.className='swipe5';rail.className='rail5';face.before(wrap);wrap.append(rail,face)
+ function slide(v,animate=true){face.style.transition=animate?'transform .23s cubic-bezier(.2,.85,.2,1)':'none';face.style.transform='translate3d('+v+'px,0,0)';wrap.dataset.open=v===-wide?'yes':'no';rail.inert=v===0}
+ function reveal(t,key,disabled=false){let a=document.createElement('button');a.textContent=t;a.disabled=disabled;rail.append(a);a.onclick=()=>{idx=i;maskEdit=null;expandedLayer=L[i].c;showBlend=false;openMenu('图层',true);let item=[...panel.querySelectorAll('.layerMenu button')].find(x=>x.textContent===key);item?.click()}}
+ reveal(L[i].lock?'解锁':'锁定',L[i].lock?'解锁':'锁定');reveal('复制','制作副本',L.length>=limit());reveal('删除','删除',L.length===1||L[i].lock);rail.inert=true
+ wrap.close5=()=>slide(0)
+ b.onpointerdown=e=>{skip=false;for(let el of panel.querySelectorAll('.swipe5'))if(el!==wrap)el.close5();start={x:e.clientX,y:e.clientY,open:wrap.dataset.open==='yes'};b.setPointerCapture(e.pointerId)}
+ b.onpointermove=e=>{if(!start)return;let dx=e.clientX-start.x,dy=e.clientY-start.y
+ if(!start.drag&&Math.abs(dx)>6&&Math.abs(dx)>Math.abs(dy))start.drag=true
+ if(start.drag){skip=true;slide(Math.max(-wide,Math.min(0,(start.open?-wide:0)+dx)),false)}}
+ b.onpointercancel=()=>{if(start)slide(start.open?-wide:0);start=null}
+ b.onpointerup=e=>{if(!start)return;let dx=e.clientX-start.x
+ if(start.open||start.drag){skip=true;slide(start.open?dx>30||!start.drag?0:-wide:dx< -38?-wide:0)
+ if(!start.open&&dx>55)change(()=>L[i].alphaLock=!L[i].alphaLock)}
+ start=null}
+
+
+ b.addEventListener('touchstart',e=>{if(e.touches.length!==2)return;e.preventDefault();slide(0);start=null;skip=true;let q=e.touches[0];layerTouch={x:q.clientX,y:q.clientY,t:performance.now(),i};clearTimeout(delay);delay=setTimeout(()=>{if(layerTouch){idx=i;layerTouch=null;selectPixels();closeMenu()}},540)},{passive:false});
  b.addEventListener('touchend',e=>{clearTimeout(delay);if(!layerTouch)return;let a=layerTouch;layerTouch=null;idx=i;if(e.changedTouches[0].clientX-a.x>35)change(()=>L[i].alphaLock=!L[i].alphaLock);else openMenu('图层透明度',true)});
  b.ontouchcancel=()=>{clearTimeout(delay);layerTouch=null};
  vis.onpointerdown=()=>{skip=false;delay=setTimeout(()=>{skip=true;change(()=>{if(isolated?.layer===L[i].c){L.forEach(l=>l.visible=isolated.flags.get(l.c)??l.visible);isolated=null}else{isolated={layer:L[i].c,flags:new Map(L.map(l=>[l.c,l.visible]))};L.forEach((l,j)=>l.visible=i===j)}})},520)};
@@ -926,7 +1007,7 @@ function effects(g,kind,strength){
  let src=g.getImageData(0,0,W,H),a=src.data,orig=new Uint8ClampedArray(a),s=strength/100;
  for(let y=0;y<H;y++){let step=kind==='故障'?Math.round(Math.sin(Math.floor(y/11)*448)*s*32):Math.round(s*22);
  for(let x=0;x<W;x++){let i=(y*W+x)*4;if(!a[i+3])continue;
- let v=(Math.random()-.5)*s*190;
+ let v=kind==='杂色'?(((Math.imul(i+17,1597334677)>>>0)/4294967296)-.5)*s*190:0;
  for(let j=0;j<3;j++){let q=i+j;
  if(kind==='杂色')a[q]+=v;
  if(kind==='锐化'&&x&&x<W-1&&y&&y<H-1)a[q]+=s*(4*orig[q]-orig[q-4]-orig[q+4]-orig[q-W*4]-orig[q+W*4]);
@@ -940,7 +1021,7 @@ function advanced(k,btn,row,range,check,html){
  if(k==='作品管理'){btn('预览作品',()=>{closeMenu();previewWork(target)});btn('移到最前',()=>{list.splice(list.indexOf(target),1);list.unshift(target);persist();resetShelf()})}
  if(k==='选区'){if(selection){btn('填充选区',()=>{edit(g=>{g.fillStyle=color;g.fillRect(0,0,W,H)});closeMenu()});btn('剪切与复制',()=>openMenu('剪贴板'))}btn('自动选择 · 点按当前层',()=>selectTool('自动选择'));range('阈值 %',threshold,0,100,v=>threshold=v);btn('选择当前层内容',selectPixels)}
  if(k==='调整')btn('更多效果',()=>openMenu('更多效果'));
- if(k==='更多效果'){let strength=55;range('强度',55,1,100,v=>strength=v);for(let t of ['锐化','杂色','半调','色差','故障','黑白'])btn(t,()=>{edit(g=>effects(g,t,strength));closeMenu()});btn('泛光',()=>{edit(g=>{let c=canvas();c.getContext('2d').drawImage(g.canvas,0,0);g.globalCompositeOperation='screen';g.filter='blur('+Math.max(2,W*.012)+'px)';g.globalAlpha=strength/100;g.drawImage(c,0,0)});closeMenu()})}
+ if(k==='更多效果')for(let t of ['锐化','杂色','半调','色差','故障','黑白','泛光'])btn(t,()=>studio4.filter(t,t==='泛光'?'bloom':'pixels',0,100,'%'),'fxRow')
  if(k==='图层透明度'){let begun=false;range('不透明度',Math.round(L[idx].a*100),0,100,v=>{if(!begun){structure();begun=true}L[idx].a=v/100;schedule();render()})}
  if(k==='图层操作'){maskEdit=null;
  let l=L[idx];btn(l.lock?'解锁':'锁定',()=>{structure();l.lock=!l.lock;render();openMenu('图层')});btn('复制图层',()=>{structure(W*H*4);let a=layer(l.name+' 副本');a.g.drawImage(l.c,0,0);a.a=l.a;a.mode=l.mode;L.splice(++idx,0,a);render();openMenu('图层')}).disabled=L.length>=limit();
@@ -1057,7 +1138,7 @@ function layerSheet(btn,row,check,range,html){
  let l=L[idx],cost=W*H*4;
  function change(fn,c=0){let scroll=panel.scrollTop;structure(c);fn();render();openMenu('图层',true);panel.scrollTop=scroll}
  let top=panel.querySelector('h3'),tools=document.createElement('span');top.insertBefore(tools,top.lastChild);tools.style='margin-left:auto';
- let quick4=row();quick4.className='grid24';btn('剪贴到下层',()=>change(()=>l.clipped=!l.clipped),l.clipped?'on':'',quick4).disabled=!idx&&!l.clipped;btn('α 锁定',()=>change(()=>l.alphaLock=!l.alphaLock),l.alphaLock?'on':'',quick4);btn('＋ 透视',studio4.newGuide,'',quick4)
+ let quick4=row();quick4.className='top5';btn('剪贴到下层',()=>change(()=>l.clipped=!l.clipped),l.clipped?'on':'',quick4).disabled=!idx&&!l.clipped;btn('α 锁定',()=>change(()=>l.alphaLock=!l.alphaLock),l.alphaLock?'on':'',quick4);btn('＋ 透视',studio4.newGuide,'',quick4)
  btn('＋ 新建',()=>change(()=>{L.splice(++idx,0,layer());maskEdit=null;expandedLayer=null},cost),'',tools).disabled=L.length>=limit();
  let labels=['正常','正片叠底','滤色','叠加','变暗','变亮','颜色减淡','颜色加深','强光','柔光','差值','排除','色相','饱和度','颜色','明度'];
  let codes=['N','M','S','O','D','L','CD','CB','HL','SL','D','Ex','H','S','C','L'];
@@ -1091,7 +1172,7 @@ function layerSheet(btn,row,check,range,html){
  item(l.lock?'解锁':'锁定',()=>change(()=>l.lock=!l.lock),false,l.lock);
  item('上移',()=>change(()=>{L.splice(idx,1);L.splice(++idx,0,l)}),idx===L.length-1);
  item('下移',()=>change(()=>{L.splice(idx,1);L.splice(--idx,0,l)}),!idx);
- item('制作副本',()=>change(()=>{let a=layer(l.name+' 副本');a.g.drawImage(l.c,0,0);let m;if(l.mask){m=layer('图层蒙版');m.g.drawImage(l.mask.c,0,0)}L.splice(++idx,0,{...l,...a,a:l.a,mode:l.mode,mask:m,reference:false});maskEdit=null},cost),L.length>=limit());
+ item('制作副本',()=>change(()=>{let a=layer(l.name+' 副本');a.g.drawImage(l.c,0,0);let m;if(l.mask){m=layer('图层蒙版');m.g.drawImage(l.mask.c,0,0)}L.splice(++idx,0,{...l,...a,vp:undefined,a:l.a,mode:l.mode,mask:m,reference:false});maskEdit=null},cost),L.length>=limit());
  item('删除',()=>change(()=>{L.splice(idx,1);idx=Math.max(0,idx-1);maskEdit=null},cost),l.lock||L.length===1).style.color='#ff8686';
  item('导出 PNG',()=>download(maskedCanvas(l).toDataURL(),'-'+l.name+'.png'));fold24(options)
  }
@@ -1101,12 +1182,49 @@ function layerSheet(btn,row,check,range,html){
 }
 
 
-let brushCursor=false,classicUI=false,extraPalette=[],interpolation='高质量',activePicker=null;
-const cursorRing=document.createElement('div');cursorRing.id='cursorRing';cursorRing.hidden=true;document.body.append(cursorRing);
-stage.addEventListener('pointermove',e=>{cursorRing.hidden=(!brushCursor&&!usingFluid(tool))||e.pointerType==='touch'||!['画笔','橡皮','涂抹','液化'].includes(tool)||!ready;if(cursorRing.hidden)return;cursorRing.style.cssText='top:'+e.clientY+'px;left:'+e.clientX+'px;width:'+size.value*scale+'px;height:'+size.value*scale+'px'});
-stage.addEventListener('pointerleave',()=>cursorRing.hidden=true);
-function storeLook(){try{localStorage.setItem('mica-look-v1',JSON.stringify({brushCursor,classicUI,left:document.body.classList.contains('left'),extraPalette}))}catch{}}
-function loadLook(){try{let a=JSON.parse(localStorage.getItem('mica-look-v1'));if(!a)return;brushCursor=a.brushCursor;classicUI=a.classicUI;extraPalette=a.extraPalette||[];document.body.classList.toggle('left',!!a.left);document.body.classList.toggle('light',classicUI)}catch{}}
+let brushCursor=true,classicUI=false,extraPalette=[],interpolation='高质量',activePicker=null;
+const cursorRing=document.createElement('canvas');cursorRing.id='cursorRing';cursorRing.hidden=true;document.body.append(cursorRing)
+let hover5=null,hoverFrame5=0,hoverKey5=''
+function hideHover5(){hover5=null;cursorRing.hidden=true;cancelAnimationFrame(hoverFrame5);hoverFrame5=0}
+function updateHover5(){
+ hoverFrame5=0
+ if(!hover5||!ready||stroke||drag||gesture||space||!brushCursor||!['画笔','橡皮','涂抹','液化'].includes(tool)||document.querySelector('dialog[open],.hud4:not(.strip4)')){cursorRing.hidden=true;return}
+ let e=hover5,p=world(local(e))
+ if(p.x<0||p.x>=W||p.y<0||p.y>=H){cursorRing.hidden=true;return}
+ let d=+size.value,tx=e.tiltX||0,ty=e.tiltY||0,altitude=e.altitudeAngle>0&&(!tx&&!ty||e.altitudeAngle<1.56)?e.altitudeAngle:Math.PI/2-Math.atan(Math.hypot(Math.tan(tx*Math.PI/180),Math.tan(ty*Math.PI/180)))
+ let side=brush===1&&e.pointerType==='pen'?Math.round(32*Math.max(0,Math.min(1,(1.25-altitude)/.98)))/32:0,nib=side?Math.round(((tx||ty?Math.atan2(ty,tx):e.azimuthAngle||0)-angle+Math.PI/2)*36)/36:0
+ let key=[tool,brush,tip?.id,d,color,roundness,tilt,side,nib,alpha.value,grain,studio24.baseID()].join('|')
+ if(key!==hoverKey5){
+ hoverKey5=key;let span=Math.ceil(d*(1.55+side*5)+10);span+=span%2;let u=Math.min(2,768/span)
+ cursorRing.width=cursorRing.height=Math.round(span*u);cursorRing.dataset.span=span
+ let g=cursorRing.getContext('2d');g.scale(u,u)
+ if(usingFluid(tool)){g.beginPath();g.arc(span/2,span/2,d/2,0,7);g.strokeStyle='#777';g.lineWidth=1.2;g.stroke()}
+ else{dab(span/2,span/2,1,{preview:true,g,side,nib,dabIndex:0,left:span,top:span,right:0,bottom:0})
+ let im=g.getImageData(0,0,cursorRing.width,cursorRing.height),a=im.data
+ for(let i=3;i<a.length;i+=4)if(a[i]){a[i]=Math.min(215,Math.sqrt(a[i]/255)*235*(brush===2?2.4:1));if(tool==='橡皮')a[i-3]=a[i-2]=a[i-1]=178}
+ g.putImageData(im,0,0)}
+ }
+ let span=+cursorRing.dataset.span*scale
+ cursorRing.hidden=false;cursorRing.style.cssText='top:'+e.clientY+'px;left:'+e.clientX+'px;width:'+span+'px;height:'+span+'px;transform:translate(-50%,-50%) rotate('+angle+'rad)'
+}
+function hoverEvent5(e){
+ if(e.pointerType==='touch'||e.buttons||stroke||e.pressure>0)return hideHover5()
+ hover5=e;if(!hoverFrame5)hoverFrame5=requestAnimationFrame(updateHover5)
+}
+window.micaPencilHover=(x,y,altitudeAngle,azimuthAngle)=>{
+ let hit=document.elementFromPoint(x,y)
+ if(!hit||!stage.contains(hit))return hideHover5()
+ hoverEvent5({clientX:x,clientY:y,altitudeAngle,azimuthAngle,pointerType:'pen'})
+}
+for(let type of ['pointerenter','pointermove','pointerup'])stage.addEventListener(type,hoverEvent5)
+for(let type of ['pointerdown','pointerleave','pointercancel'])stage.addEventListener(type,hideHover5,true)
+window.addEventListener('blur',hideHover5)
+size.addEventListener('input',updateHover5)
+
+
+
+function storeLook(){try{localStorage.setItem('mica-look-v1',JSON.stringify({hoverV5:true,brushCursor,classicUI,left:document.body.classList.contains('left'),extraPalette}))}catch{}}
+function loadLook(){try{let a=JSON.parse(localStorage.getItem('mica-look-v1'));if(!a)return;brushCursor=a.hoverV5?a.brushCursor!==false:true;classicUI=a.classicUI;extraPalette=a.extraPalette||[];document.body.classList.toggle('left',!!a.left);document.body.classList.toggle('light',classicUI)}catch{}}
 function grabPalette(){
  let f=document.createElement('input');f.type='file';f.accept='image/*';
  f.onchange=async()=>{if(!f.files[0])return;let url=URL.createObjectURL(f.files[0]),im=new Image();try{im.src=url;await im.decode();let c=canvas(100,100),g=c.getContext('2d');g.drawImage(im,0,0,100,100);let a=g.getImageData(0,0,100,100).data,bins=new Map();
@@ -1115,7 +1233,7 @@ function grabPalette(){
 }
 function polish(k,btn,row,range,check,html){
  if(k==='画笔'&&unlocked){let r=row();r.innerHTML='<input type="text" placeholder="搜索笔刷" style="width:100%">';r.firstChild.oninput=e=>{for(let b of panel.querySelectorAll('button.full')){if(!b.querySelector('canvas,img')&&!customBrushes.some(a=>a.name===b.textContent))continue;(b.parentElement===panel?b:b.parentElement).hidden=!b.textContent.toLowerCase().includes(e.target.value.toLowerCase())}}}
- if(k==='设置'){range('填色阈值 %',threshold,0,100,v=>threshold=v);check('浅色工具栏',classicUI,v=>{classicUI=v;document.body.classList.toggle('light',v);storeLook()});check('笔尖轮廓',brushCursor,v=>{brushCursor=v;storeLook()})}
+ if(k==='设置'){range('填色阈值 %',threshold,0,100,v=>threshold=v);check('浅色工具栏',classicUI,v=>{classicUI=v;document.body.classList.toggle('light',v);storeLook()});check('悬停笔尖预览',brushCursor,v=>{brushCursor=v;updateHover5();storeLook()})}
  if(k==='变换'){
  html('<small>插值方式</small>');let r=row();for(let m of ['最近邻','线性','高质量'])btn(m,()=>{interpolation=m;openMenu(k,true)},interpolation===m?'on':'sub',r);
  r=row();for(let [t,x,y] of [['←',-1,0],['↑',0,-1],['↓',0,1],['→',1,0]])btn(t,()=>transform(x,y),'sub',r);
@@ -1155,14 +1273,14 @@ let cloneSource=null,cloneOffset=null;
 function further(k,btn,row,range,check,html){
  if(k==='更多效果'){
  btn('仿制 · 先点源位置再绘制',()=>{cloneSource=cloneOffset=null;selectTool('仿制');toast('点按当前层选择来源，再拖动画笔')});
- btn('动态模糊与透视模糊',()=>openMenu('方向模糊'));
+ 
  btn('颜色平衡与渐变映射',()=>openMenu('色彩处理'))
  }
- if(k==='方向模糊'){
- let amount=15,a=0;range('距离',15,1,100,v=>amount=v);range('角度',0,-180,180,v=>a=v*Math.PI/180);
- for(let type of ['动态模糊','透视模糊'])btn(type+' ↔',()=>studio4.filter(type,'direction',amount,100,'px',a));for(let type of ['动态模糊','透视模糊'])btn(type,()=>{edit(g=>{let c=canvas();c.getContext('2d').drawImage(g.canvas,0,0);g.clearRect(0,0,W,H);g.globalCompositeOperation='lighter';g.globalAlpha=1/21;for(let j=-10;j<=10;j++){let s=amount*j/20;if(type==='动态模糊')g.drawImage(c,s*Math.cos(a),s*Math.sin(a));else g.drawImage(c,-s,-s*H/W,W+2*s,H+2*s*H/W)}});closeMenu()});
- html('<p>透视模糊以画布中心为消失点。</p>')
- }
+
+
+
+
+
  if(k==='色彩处理'){
  let bias=[0,0,0];['青 ↔ 红','品红 ↔ 绿','黄 ↔ 蓝'].forEach((t,j)=>range(t,0,-100,100,v=>bias[j]=v));
  let r=row();r.innerHTML='暗部<input type="color" id="low" value="#153865">亮部<input type="color" id="high" value="#ffdca5">';
@@ -1222,6 +1340,55 @@ function beginFluid(s){
  if(tool==='液化'&&warpBase?.source!==s.l.c)captureWarp();
  s.mode=tool==='涂抹'?'混色':warpMode
 }
+function flushSmear(s){
+ let t=s.tile5;if(!t||t.r<=t.l)return
+ s.l.g.putImageData(t.im,t.x,t.y,t.l-t.x,t.t-t.y,t.r-t.l,t.b-t.t)
+ t.l=W;t.t=H;t.r=t.b=0;cachedPixels.delete(s.l.c)
+}
+function smear5(s,trail,x,y,dx,dy,rad,power,dist,left,top,right,bottom){
+ const drag=dragColor/100,ux=-dx*(.78+drag*.85),uy=-dy*(.78+drag*.85),sx=Math.floor(ux),sy=Math.floor(uy),a=ux-sx,b=uy-sy,
+ w0=(1-a)*(1-b),w1=a*(1-b),w2=(1-a)*b,w3=a*b,
+ x0=Math.max(0,left+Math.min(0,sx)),x1=Math.min(W,right+Math.max(0,sx+1)),y0=Math.max(0,top+Math.min(0,sy)),y1=Math.min(H,bottom+Math.max(0,sy+1))
+ let t=s.tile5
+ if(!t||x0<t.x||x1>t.x+t.w||y0<t.y||y1>t.y+t.h){
+ flushSmear(s)
+ let margin=Math.max(40,Math.ceil(rad*1.4)),X=Math.max(0,x0-margin),Y=Math.max(0,y0-margin),w=Math.min(W,x1+margin)-X,h=Math.min(H,y1+margin)-Y
+ t=s.tile5={x:X,y:Y,w,h,im:s.l.g.getImageData(X,Y,w,h),l:W,t:H,r:0,b:0}
+ }
+ const src=t.im.data,stride=t.w*4,c=4*((Math.max(top,Math.min(bottom-1,Math.round(y)))-t.y)*t.w+Math.max(left,Math.min(right-1,Math.round(x)))-t.x)
+ let pig=trail.pigment??(trail.pigment=src.slice(c,c+4)),carry=pig[3]?drag*.28:0,keep=1-carry,
+ f0=power*Math.min(1,dist/rad*7),soft=1/Math.max(.02,s.softness),inv=1/(rad*rad),fixed=s.l.alphaLock,sel=s.selection,
+ stepY=uy<0?-1:1,stepX=ux<0?-1:1,cr=src[c],cg=src[c+1],cb=src[c+2],ca=src[c+3]
+ // Traverse against the flow so interpolation reads untouched source pixels.
+ for(let j=stepY>0?top:bottom-1;j>=top&&j<bottom;j+=stepY){
+ let dy2=(j-y)*(j-y),span=Math.sqrt(Math.max(0,rad*rad-dy2)),lo=Math.max(left,Math.ceil(x-span)),hi=Math.min(right,Math.floor(x+span)+1)
+ let row=(j-t.y)*t.w-t.x,sourceRow=(Math.max(0,Math.min(H-1,j+sy))-t.y)*stride,nextRow=(Math.max(0,Math.min(H-1,j+sy+1))-t.y)*stride
+ for(let i=stepX>0?lo:hi-1;i>=lo&&i<hi;i+=stepX){
+ let k=(row+i)*4,A=src[k+3];if(fixed&&!A||sel&&!sel[(j*W+i)*4+3])continue
+ let f=Math.min(1,(1-Math.sqrt(((i-x)*(i-x)+dy2)*inv))*soft);if(f<=0)continue
+ let blend=f*f*(3-2*f)*f0,off=(Math.max(0,Math.min(W-1,i+sx))-t.x)*4,nx=(Math.max(0,Math.min(W-1,i+sx+1))-t.x)*4
+ let aa=sourceRow+off,ab=sourceRow+nx,ba=nextRow+off,bb=nextRow+nx
+ if(A===255&&(!carry||pig[3]===255)&&(src[aa+3]&src[ab+3]&src[ba+3]&src[bb+3])===255){
+ let m=blend*keep,h=carry*blend,d=1-blend
+ src[k]=src[k]*d+(src[aa]*w0+src[ab]*w1+src[ba]*w2+src[bb]*w3)*m+pig[0]*h
+ src[k+1]=src[k+1]*d+(src[aa+1]*w0+src[ab+1]*w1+src[ba+1]*w2+src[bb+1]*w3)*m+pig[1]*h
+ src[k+2]=src[k+2]*d+(src[aa+2]*w0+src[ab+2]*w1+src[ba+2]*w2+src[bb+2]*w3)*m+pig[2]*h
+ continue}
+ let u=w0*src[aa+3],v=w1*src[ab+3],w=w2*src[ba+3],z=w3*src[bb+3],B=u+v+w+z
+ if(!B&&!carry)continue
+ let old=A*(1-blend),oa=old+(B*keep+pig[3]*carry)*blend
+ if(!fixed)src[k+3]=oa
+ if(oa>.0001){
+ let m=blend*keep/oa,h=pig[3]*carry*blend/oa,d=old/oa
+ for(let n=0;n<3;n++)src[k+n]=src[k+n]*d+(src[aa+n]*u+src[ab+n]*v+src[ba+n]*w+src[bb+n]*z)*m+pig[n]*h
+ }
+ }}
+ let learn=Math.min(1,(.1+.95*(1-drag))*dist/rad*2)
+ if(ca){pig[0]+=learn*(cr-pig[0]);pig[1]+=learn*(cg-pig[1]);pig[2]+=learn*(cb-pig[2]);pig[3]+=learn*(ca-pig[3])}else pig[3]*=1-learn
+ t.l=Math.min(t.l,left);t.t=Math.min(t.t,top);t.r=Math.max(t.r,right);t.b=Math.max(t.b,bottom)
+ s.left=Math.min(s.left,left);s.top=Math.min(s.top,top);s.right=Math.max(s.right,right);s.bottom=Math.max(s.bottom,bottom)
+}
+
 function warpDab(x,y,p){
  let s=stroke,slot=s.dabIndex++,prev=s.trails[slot],dx=prev?x-prev.x:0,dy=prev?y-prev.y:0,m=s.mode,sm=m==='混色',rad=Math.max(1,+size.value*.5*(pressure?.13+.87*p:1)),strength=s.power*(flow?p:1);
  let trail=s.trails[slot]={x,y,pigment:prev?.pigment};
@@ -1230,7 +1397,7 @@ function warpDab(x,y,p){
  if((m==='推移'||sm)&&!prev){if(sm&&x>=0&&x<W&&y>=0&&y<H)trail.pigment=s.l.g.getImageData(Math.floor(x),Math.floor(y),1,1).data;return}
  let left=Math.max(0,Math.floor(x-rad)),top=Math.max(0,Math.floor(y-rad)),right=Math.min(W,Math.ceil(x+rad)+1),bottom=Math.min(H,Math.ceil(y+rad)+1);
  if(left>=right||top>=bottom)return;
- let pad=Math.ceil(rad*(sm?.52:.36))+3,X=Math.max(0,left-pad),Y=Math.max(0,top-pad),w=Math.min(W,right+pad)-X,h=Math.min(H,bottom+pad)-Y;
+ if(sm)return smear5(s,trail,x,y,dx,dy,rad,strength,dist,left,top,right,bottom);let pad=Math.ceil(rad*(sm?.52:.36))+3,X=Math.max(0,left-pad),Y=Math.max(0,top-pad),w=Math.min(W,right+pad)-X,h=Math.min(H,bottom+pad)-Y;
  let g=s.l.g,img=g.getImageData(X,Y,w,h),out=img.data,src=new Uint8ClampedArray(out),base=m==='重建'?warpBase.c.getContext('2d').getImageData(X,Y,w,h).data:null;
  let fixed=s.l.alphaLock,force=strength*(prev?Math.min(1,dist/rad*3.5):1),inv=1/rad,soft=Math.max(.02,s.softness),pig=trail.pigment,drag=dragColor/100;
  let center=(Math.max(0,Math.min(h-1,Math.round(y-Y)))*w+Math.max(0,Math.min(w-1,Math.round(x-X))))*4;
@@ -2001,12 +2168,13 @@ function place24(img,target,shape4){
  d.onclose=()=>{if(target&&!done)render();window.removeEventListener('resize',preview);d.remove()};window.addEventListener('resize',preview);d.showModal();preview();if(txt)txt.select()
 }
 function fold24(options){
- let more=document.createElement('details');more.innerHTML='<summary>更多操作</summary>';for(let b of [...options.children])if(!/^(变换图层|重命名|选择内容|Alpha 锁定|剪辑蒙版|蒙版|应用蒙版|填色)$/.test(b.textContent))more.append(b);options.append(more)
+ let more=document.createElement('details');more.innerHTML='<summary>更多操作</summary><div class="more5"></div>'
+ for(let b of [...options.children]){if(['Alpha 锁定','剪辑蒙版'].includes(b.textContent)){b.remove();continue}if(!/^(变换图层|重命名|选择内容|蒙版|应用蒙版|填色)$/.test(b.textContent))more.lastChild.append(b)}options.append(more)
 }
-function quickLayer24(){
- let o=panel.querySelector('.layerMenu');if(!o)return;let a=document.createElement('div');a.className='row quick24';let r=panel.querySelector('.layerLine.active');if(r)r.after(a);else o.before(a);
- for(let b of [...o.querySelectorAll('button')])if(['锁定','解锁','制作副本','删除'].includes(b.textContent)){if(b.textContent==='制作副本')b.textContent='复制';a.append(b)}o.hidden=true;let c=document.createElement('button');c.textContent='×';c.onclick=()=>openMenu('图层',true);a.append(c);a.scrollIntoView({block:'nearest'})
-}
+
+
+
+
 function ui24(k,btn,row,range,check,html){
  panel.dataset.page=k;if(k==='关注解锁'&&!window.toy?.getAuthorRelation)followStatus='请在哔哩哔哩 Toy 内关注本作 UP 主并验证。';
  if(k==='画笔'){studio24.list(btn,row,html);return true}
@@ -2038,7 +2206,7 @@ function ui24(k,btn,row,range,check,html){
  ['添加图片和文字','在操作中添加，拖动画面定位，上方 ↻ 旋转，左下 ⇆ 自由缩放，右下 ⤢ 等比缩放。点击框外画布确认。文字可换本机字体、字号与颜色。点完成写入新像素层，文字随之栅格化。'],
  ['参考与辅助线','参考窗口可放图片、调整透明度和固定到画布。木偶可拖关节摆姿势、调视角和灯光。构图线在画布与辅助线中设置，不进入导出。'],
  ['保存与解锁','画廊、笔刷和色板保存在当前浏览器。重要作品请导出 Mica 工程备份。画廊可导入 PSD 像素层，Procreate 工程仅读内嵌预览。关注当前 Toy 发布者后重新验证，可用笔刷库、导入、动态笔尖、木偶和动画辅助。'],
- ['渐变与调整','渐变。选择颜色与透明度，点拖动绘制渐变，在画布拉出方向和范围。调整。点击带 ↔ 的效果名称，左右滑动后松手应用。'],['透视与剪贴','透视。图层面板添加透视辅助层，点移动消失点后在画布拖动。剪贴。灰底上方新建绘画层，打开剪贴到下层即可上色。'],['动画','时间轴。每层一帧，添加或复制帧后直接绘制。结束时间轴后可预览并导出 GIF。'],['形状变换','停笔识别后点编辑形状，选择拖动、缩放、旋转。蒙版、选区和透明度锁定时仅可编辑形状参数。'],['快捷键','B 画笔，E 橡皮，I 取色，空格拖动。Ctrl / ⌘ + Z 撤销，加 Shift 重做。']])html('<details class="help24"><summary>'+t+'</summary><article>'+d.split('。').filter(Boolean).map((v,i)=>'<div><b>'+({'画布与手势':['绘制与视角','撤销与重做','复位','快速形状'],'选色与填充':['取色','填充','替换色格'],'自定义笔刷':['进入工作室','制作副本','基本参数','压力配色','循环与随机','独立保存','设备'],'图层与蒙版':['常用操作','滑动操作','排序','混合模式','蒙版明暗'],'选区和变换':['建立选区','范围提示','取消选区','变换与移动'],'添加图片和文字':['变换手柄','确认','字体','写入图层'],'参考与辅助线':['图片','木偶','构图线'],'保存与解锁':['本地存储','备份','工程兼容','高级功能'],'快捷键':['工具','历史记录']}[t]?.[i]||'提示')+'</b><br>'+v+'</div>').join('')+'</article></details>');return true}
+ ['渐变与调整','渐变。选择颜色与透明度，点拖动绘制渐变，在画布拉出方向和范围。调整。点击带 ↔ 的效果名称，可反复左右滑动，按住原图对比，点完成应用。'],['透视与剪贴','透视。图层面板添加透视辅助层，点移动消失点后在画布拖动。剪贴。灰底上方新建绘画层，打开剪贴到下层即可上色。'],['动画','时间轴。每层一帧，添加或复制帧后直接绘制。结束时间轴后可预览并导出 GIF。'],['形状变换','停笔识别后点编辑形状，选择拖动、缩放、旋转。蒙版、选区和透明度锁定时仅可编辑形状参数。'],['快捷键','B 画笔，E 橡皮，I 取色，空格拖动。Ctrl / ⌘ + Z 撤销，加 Shift 重做。']])html('<details class="help24"><summary>'+t+'</summary><article>'+d.split('。').filter(Boolean).map((v,i)=>'<div><b>'+({'画布与手势':['绘制与视角','撤销与重做','复位','快速形状'],'选色与填充':['取色','填充','替换色格'],'自定义笔刷':['进入工作室','制作副本','基本参数','压力配色','循环与随机','独立保存','设备'],'图层与蒙版':['常用操作','滑动操作','排序','混合模式','蒙版明暗'],'选区和变换':['建立选区','范围提示','取消选区','变换与移动'],'添加图片和文字':['变换手柄','确认','字体','写入图层'],'参考与辅助线':['图片','木偶','构图线'],'保存与解锁':['本地存储','备份','工程兼容','高级功能'],'快捷键':['工具','历史记录']}[t]?.[i]||'提示')+'</b><br>'+v+'</div>').join('')+'</article></details>');return true}
 }
 $('#adjust').innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M3 6h4m4 0h10M3 12h11m4 0h3M3 18h6m4 0h8"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></svg>';
 
@@ -2065,7 +2233,7 @@ function newGuide(){if(joint())return toast('透视辅助层仅用于个人作�
 function guideRow(l,r,b,change){let v=l.vp;r.className='row vrow4';b('⌖　透视辅助层',()=>{guideLayer=l;point=0;idx=Math.min(idx,L.indexOf(l));openMenu('透视辅助层',true);overlay()},'full',r);b(v.on?'显示':'隐藏',()=>change(()=>l.vp={...v,on:!v.on}),'',r)}
 function arm(m){closeMenu();mode=m;bar?.remove();bar=document.createElement('div');bar.className='hud4';document.body.append(bar);let span=document.createElement('span');span.textContent=m;bar.append(span);button(bar,'完成',()=>{disarm();render()});return span}
 function button(r,t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;r.append(b);return b}
-function disarm(){if(moving?.base){let g=moving.layer.g;g.clearRect(0,0,W,H);g.drawImage(moving.base,0,0)}moving=null;mode='';bar?.remove();bar=null}
+function disarm(){if(fx)return finishFX(true);if(moving?.base){let g=moving.layer.g;g.clearRect(0,0,W,H);g.drawImage(moving.base,0,0)}moving=null;mode='';bar?.remove();bar=null}
 function gradient(g,a,b){
  let dx=b.x-a.x,dy=b.y-a.y,d=Math.max(1,Math.hypot(dx,dy)),ang=Math.atan2(dy,dx),c
  let ramp=q=>{for(let z of stops)q.addColorStop(z.p/100,z.c+Math.round(z.a*2.55).toString(16).padStart(2,'0'));return q}
@@ -2081,15 +2249,15 @@ function gradient(g,a,b){
 }
 function paint(p){let m=moving,l=m.layer,g=l.g;g.clearRect(0,0,W,H);g.drawImage(m.base,0,0);g.save();clip(g)
  if(mode==='渐变'){if(l.alphaLock)g.globalCompositeOperation='source-atop';gradient(g,m.p,p)}
- else{let value=clamp(Math.round(m.value+(p.clientX-m.x)*fx.max/Math.max(220,innerWidth*.55)),0,fx.max);bar.firstChild.textContent=fx.t+' '+value+fx.unit;fx.value=value;g.clearRect(0,0,W,H);if(fx.key==='direction'){
- g.globalCompositeOperation='lighter';g.globalAlpha=1/21
- for(let j=-10;j<=10;j++){let s=value*j/20;if(fx.t==='动态模糊')g.drawImage(m.base,s*Math.cos(fx.angle),s*Math.sin(fx.angle));else g.drawImage(m.base,-s,-s*H/W,W+2*s,H+2*s*H/W)}
- }else{g.filter=fx.key+'('+value+fx.unit+')';g.drawImage(m.base,0,0)}}
+
+
+
+
  g.restore();cachedPixels.delete(l.c);render()
 }
 for(let type of ['pointerdown','pointermove','pointerup','pointercancel'])stage.addEventListener(type,e=>{
  if(film&&clock&&type==='pointerdown')stop();if(!mode||!ready||!e.isPrimary)return
- e.stopImmediatePropagation();e.preventDefault();let p=world(local(e));p.clientX=e.clientX
+ e.stopImmediatePropagation();e.preventDefault();let p=world(local(e));p.clientX=e.clientX;if(fx)return slideFX(e,p)
  if(type==='pointerdown'){
  stage.setPointerCapture(e.pointerId);moving={p,x:e.clientX,value:fx?.value||0}
  if(mode==='渐变'||mode==='调整'){let l=L[idx];if(l.lock||!l.visible||maskEdit){disarm();return toast('请选择可见、未锁定的绘画层')}let c=canvas();c.getContext('2d').drawImage(l.c,0,0);Object.assign(moving,{base:c,layer:l})}
@@ -2101,7 +2269,107 @@ for(let type of ['pointerdown','pointermove','pointerup','pointercancel'])stage.
  else if(type!=='pointerdown')paint(p)
  if(type==='pointerup'){if(moving.base){pixels(moving.layer,0,0,W,H,moving.base.getContext('2d'));moving=null;disarm()}else{moving=null;schedule()}render()}
 },true)
-function filter(t,key,val,max,unit,angle=0){if(key!=='direction'&&!('filter'in ctx))return toast('当前系统不支持该滤镜');fx={t,key,value:val,max,unit,angle};arm('调整').textContent=t+' · 左右滑动'}
+function adjustmentMenu(btn,html){
+ panel.dataset.page='调整';panel.classList.add('leftPanel')
+ function group(name,items){html('<h4>'+name+'</h4>');for(let [t,key,neutral=0,max=100,unit='%'] of items)btn(t,()=>filter(t,key,neutral,max,unit),'fxRow')}
+ group('模糊',[['高斯模糊','blur',0,40,'px'],['动态模糊','direction'],['透视模糊','direction']])
+ group('色彩',[['亮度','brightness',100,200],['对比度','contrast',100,200],['饱和度','saturate',100,300],['色相','hue-rotate',0,360,'deg'],['反相','invert'],['复古暖调','sepia']])
+ html('<h4>工具</h4>');for(let [t,k] of [['液化','液化'],['渐变填充','渐变'],['更多效果','更多效果']])btn(t,()=>openMenu(k),'fxRow')
+}
+function filter(t,key,val,max,unit,angle=0){
+ 
+ let l=L[idx];if(l.lock||!l.visible||maskEdit)return toast('请先选择未锁定的绘画层')
+ if(tool==='液化')selectTool('画笔')
+ closeMenu();mode='调整';bar=document.createElement('div');bar.className='hud4 fxControls';document.body.append(bar)
+ let meter=document.createElement('div');meter.className='fxMeter';document.body.append(meter)
+ fx={t,key,value:val,neutral:val,max,unit,angle,meter,layer:l,c:canvas(),past:[],next:[],cx:.5,cy:.5}
+ $('#adjust').classList.add('on')
+ button(bar,'取消',()=>finishFX(false))
+ button(bar,'撤销',()=>historyFX(fx.past,fx.next))
+ button(bar,'重做',()=>historyFX(fx.next,fx.past))
+ button(bar,'复位',()=>{saveFX();fx.value=val;fx.angle=0;fx.cx=fx.cy=.5;paintFX()})
+ if(t==='透视模糊')button(bar,'移动中心',e=>{fx.pick=!fx.pick;e.target.classList.toggle('on',fx.pick)})
+ let compare=button(bar,'原图',()=>{})
+ compare.onpointerdown=e=>{compare.setPointerCapture(e.pointerId);fx.compare=true;render()}
+ compare.onlostpointercapture=()=>{if(fx){fx.compare=false;render()}}
+ button(bar,'完成',()=>finishFX(true));paintFX()
+}
+function stateFX(){let {value,angle,cx,cy}=fx;return {value,angle,cx,cy}}
+function saveFX(){fx.past.push(stateFX());if(fx.past.length>32)fx.past.shift();fx.next=[]}
+function historyFX(a,b){if(!a.length)return;b.push(stateFX());Object.assign(fx,a.pop());paintFX()}
+function paintFX(){
+ let {t,key,unit,layer:l,c,value:v,angle:a,max,cx,cy,meter,neutral}=fx
+ cancelAnimationFrame(fx.frame);fx.frame=0
+ let pct=Math.round(v/max*100)
+ meter.textContent=t+'　'+(neutral===100?v+'%':unit==='deg'?v+'°':pct+'%')+(key==='direction'&&t==='动态模糊'?'　'+Math.round(a*180/Math.PI)+'°':'')+(v===neutral?'　左右滑动':'')
+ meter.style.setProperty('--pct',pct+'%')
+ bar.children[1].disabled=!fx.past.length;bar.children[2].disabled=!fx.next.length
+ let g=c.getContext('2d');g.clearRect(0,0,W,H);g.drawImage(l.c,0,0)
+ if(v!==neutral){g.save();clip(g);g.clearRect(0,0,W,H)
+ if(key==='pixels'){g.drawImage(l.c,0,0);effects(g,t,v)}
+ else if(key!=='direction'&&!('filter'in g))software5(g,l,key,v)
+ else if(key==='bloom'){g.drawImage(l.c,0,0);g.globalCompositeOperation='screen';g.filter='blur('+Math.max(2,W*.012)+'px)';g.globalAlpha=v/100;g.drawImage(l.c,0,0)}
+ else if(key==='direction'){
+ g.globalCompositeOperation='lighter';g.globalAlpha=1/21
+ for(let j=-10;j<=10;j++){let z=v*j/20;if(t==='动态模糊')g.drawImage(l.c,z*Math.cos(a),z*Math.sin(a));else g.drawImage(l.c,-2*z*cx,-2*z*cy*H/W,W+2*z,H+2*z*H/W)}
+ }else{g.filter=key+'('+v+unit+')';g.drawImage(l.c,0,0)}
+ g.restore()}
+ render()
+}
+function finishFX(apply){
+ if(!fx)return
+ if(apply&&fx.frame)paintFX()
+ let {meter,layer:l,c,value,neutral,frame}=fx
+ cancelAnimationFrame(frame);fx=null;meter.remove();bar.remove();bar=null;moving=null;mode='';$('#adjust').classList.remove('on')
+ if(apply&&value!==neutral&&L.includes(l)){pixels(l);l.g.clearRect(0,0,W,H);l.g.drawImage(c,0,0)}
+ render()
+}
+function slideFX(e,p){
+ if(e.type==='pointerdown'){stage.setPointerCapture(e.pointerId);moving={x:e.clientX,y:e.clientY,start:stateFX()};return}
+ if(!moving)return
+ if(e.type==='pointercancel'){Object.assign(fx,moving.start);moving=null;paintFX();return}
+ let dx=e.clientX-moving.x,dy=e.clientY-moving.y
+ if(!moving.changed&&(fx.pick||Math.hypot(dx,dy)>2)){saveFX();moving.changed=true}
+ if(moving.changed){
+ if(fx.pick){fx.cx=clamp(p.x/W);fx.cy=clamp(p.y/H)}
+ else {let delta=dx;if(fx.t==='动态模糊'){delta=Math.hypot(dx,dy)*(dx<0?-1:1);fx.angle=Math.atan2(dy,dx)-angle}
+ fx.value=clamp(Math.round(moving.start.value+delta*fx.max/Math.max(180,innerWidth*.62)),0,fx.max)}
+ if(!fx.frame)fx.frame=requestAnimationFrame(()=>{if(fx)paintFX()})
+ }
+ if(e.type==='pointerup'){moving=null;paintFX()}
+}
+window.addEventListener('keydown',e=>{if(!fx)return;e.preventDefault();e.stopImmediatePropagation();if(e.key==='Escape')finishFX(false);if(e.key==='Enter')finishFX(true);if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z')e.shiftKey?historyFX(fx.next,fx.past):historyFX(fx.past,fx.next)},true)
+document.addEventListener('click',e=>{if(!fx||bar.contains(e.target))return
+ let el=e.target.closest('button');if(!el)return
+ if(el.id==='undo'||el.id==='redo'){e.stopImmediatePropagation();el.id==='undo'?historyFX(fx.past,fx.next):historyFX(fx.next,fx.past);return}
+ finishFX(true);if(el.id==='adjust')e.stopImmediatePropagation()
+},true)
+function software5(g,l,key,v){
+ let w=fx.work??(fx.work=canvas()),h=w.getContext('2d',{willReadFrequently:true})
+ h.clearRect(0,0,W,H);h.drawImage(l.c,0,0)
+ let im=h.getImageData(0,0,W,H),d=im.data
+ if(key==='blur'||key==='bloom'){
+ let temp=new Uint8ClampedArray(d.length),r=Math.max(1,Math.round(key==='bloom'?Math.max(2,W*.012):v)),div=2*r+1
+ for(let i=0;i<d.length;i+=4){let a=d[i+3]/255;d[i]*=a;d[i+1]*=a;d[i+2]*=a}
+ function blur(a,b,lines,count,step,jump){
+ for(let line=0;line<lines;line++)for(let c=0;c<4;c++){
+ let start=line*jump+c,sum=0
+ for(let j=0;j<=Math.min(count-1,r);j++)sum+=a[start+j*step]
+ for(let j=0,k=start;j<count;j++,k+=step){
+ b[k]=sum/div;if(j>=r)sum-=a[k-r*step];if(j+r+1<count)sum+=a[k+(r+1)*step]
+ }}}
+ for(let i=0;i<3;i++){blur(d,temp,H,W,4,W*4);blur(temp,d,W,H,W*4,4)}
+ for(let i=0;i<d.length;i+=4)if(d[i+3]){let a=255/d[i+3];d[i]*=a;d[i+1]*=a;d[i+2]*=a}
+ }else{
+ let f=v/100,cos=Math.cos(v*Math.PI/180),sin=Math.sin(v*Math.PI/180)
+ for(let i=0;i<d.length;i+=4){let r=d[i],g=d[i+1],b=d[i+2],y=.213*r+.715*g+.072*b
+ if(key==='hue-rotate'){d[i]=y+cos*(r-y)+sin*(b-y);d[i+1]=y+cos*(g-y)+sin*(.143*r+.14*g-.283*b);d[i+2]=y+cos*(b-y)+sin*(y-r)}
+ else if(key==='sepia'){d[i]=r*(1-f)+f*(.393*r+.769*g+.189*b);d[i+1]=g*(1-f)+f*(.349*r+.686*g+.168*b);d[i+2]=b*(1-f)+f*(.272*r+.534*g+.131*b)}
+ else for(let j=i;j<i+3;j++){let x=d[j];d[j]=key==='brightness'?x*f:key==='contrast'?(x-127.5)*f+127.5:key==='saturate'?y+(x-y)*f:key==='invert'?x+(255-2*x)*f:x}
+ }}
+ h.putImageData(im,0,0);if(key==='bloom'){g.drawImage(l.c,0,0);g.globalCompositeOperation='screen';g.globalAlpha=v/100}g.drawImage(w,0,0)
+}
+
 function stop(){clearInterval(clock);clock=null;if(strip?.firstChild)strip.firstChild.textContent='▶'}
 function timeline(){
  if(joint())return toast('请先将茶绘复制到个人画廊')
@@ -2115,7 +2383,7 @@ function timeline(){
  L.forEach((l,i)=>{let b=button(strip,i+1,()=>{idx=i;timeline()});b.dataset.frame=i;let c=canvas(46,32);c.getContext('2d').drawImage(l.c,0,0,46,32);b.prepend(c)})
  button(strip,'结束',()=>{stop();film=onion=false;strip.remove();render();openMenu('动画辅助')});mark();maskEdit=selection=null;render();strip.querySelector('.on[data-frame]')?.scrollIntoView({block:'nearest',inline:'nearest'})
 }
-function page(k,btn,row,range,check,html){
+function page(k,btn,row,range,check,html){panel.dataset.page=k;if(k==='调整'){adjustmentMenu(btn,html);return true}
  if(k==='设置')btn('自定义快捷键',()=>openMenu('快捷键方案'))
  if(k==='对称绘画'){btn('拖动对称中心',()=>{if(sym==='无')sym='垂直';arm('对称中心');overlay()});btn('恢复居中',()=>{axis=[.5,.5];schedule();overlay()})}
  if(k==='画布与辅助线')btn('＋ 透视辅助层',newGuide)
@@ -2132,14 +2400,14 @@ function page(k,btn,row,range,check,html){
  }
  if(k==='渐变'){
  if(!stops.length)stops=[{c:color,p:0,a:100},{c:color,p:100,a:0}]
- let redraw=()=>openMenu(k,true),r=row();r.className='grid24'
+ let redraw=()=>openMenu(k,true),r=row();r.className='gradTypes'
  for(let t of ['线性','径向','角度','镜像','菱形'])btn(t,()=>{style=t;redraw()},style===t?'on':'',r)
  let sw=row();sw.style.cssText='height:24px;border-radius:8px'
- function refresh(){sw.style.background='linear-gradient(90deg,'+[...stops].sort((a,b)=>a.p-b.p).map(o=>o.c+Math.round(o.a*2.55).toString(16).padStart(2,'0')+' '+o.p+'%').join(',')+')'}
- refresh();let presets=row();for(let t of ['前景至透明','双色','反向'])btn(t,()=>{if(t==='反向')stops.forEach(z=>z.p=100-z.p);else stops=[{c:color,p:0,a:100},{c:t==='双色'?prevColor:color,p:100,a:t==='双色'?100:0}];redraw()},'',presets)
+ function refresh(){sw.style.background='linear-gradient(90deg,'+[...stops].sort((a,b)=>a.p-b.p).map(o=>o.c+Math.round(o.a*2.55).toString(16).padStart(2,'0')+' '+o.p+'%').join(',')+'),repeating-conic-gradient(#45474e 0 25%,#303136 0 50%) 0 0 / 14px 14px'}
+ refresh();let presets=row();presets.className='gradPresets';for(let t of ['前景至透明','双色','反向'])btn(t,()=>{if(t==='反向')stops.forEach(z=>z.p=100-z.p);else stops=[{c:color,p:0,a:100},{c:t==='双色'?prevColor:color,p:100,a:t==='双色'?100:0}];redraw()},'',presets)
  btn('拖动绘制渐变',()=>arm('渐变'),'primary full')
- for(let z of stops.sort((a,b)=>a.p-b.p)){let r=row(),el=document.createElement('input');el.type='color';el.value=z.c;el.oninput=()=>{z.c=el.value;refresh()};r.append(el);btn('当前色',()=>{z.c=color;redraw()},'',r);if(stops.length>2)btn('删除',()=>{stops.splice(stops.indexOf(z),1);redraw()},'',r)
- range('位置',z.p,0,100,v=>{z.p=v;refresh()});range('不透明度',z.a,0,100,v=>{z.a=v;refresh()})}
+ for(let z of stops.sort((a,b)=>a.p-b.p)){let card=document.createElement('div');card.className='stop5';panel.append(card);let r=row(),el=document.createElement('input');el.type='color';el.value=z.c;let code=document.createElement('b');code.textContent=z.c.toUpperCase();el.oninput=()=>{z.c=el.value;code.textContent=z.c.toUpperCase();refresh()};r.append(el,code);card.append(r);btn('当前色',()=>{z.c=color;redraw()},'',r);if(stops.length>2)btn('删除',()=>{stops.splice(stops.indexOf(z),1);redraw()},'',r)
+ let pos=range('位置',z.p,0,100,v=>{z.p=v;refresh()});let opacity=range('不透明度',z.a,0,100,v=>{z.a=v;refresh()});card.append(pos.parentNode,opacity.parentNode)}
  if(stops.length<12)btn('＋ 添加色标',()=>{stops.push({p:50,c:color,a:100});redraw()})
  }
  if(k==='快捷键方案')keysPage(btn,row,html)
@@ -2179,7 +2447,7 @@ window.addEventListener('keydown',e=>{
  else if(n==='撤销'||n==='重做')$(n==='撤销'?'#undo':'#redo').click()
  else if(n==='保存')save()
  else if(n==='适应画布')fit()
- else if(n.endsWith('笔刷')){size.value=+size.value+(n==='放大笔刷'?1:-1)*Math.ceil(+size.value*.12);size.oninput()}
+ else if(n.endsWith('笔刷')){size.value=+size.value+(n==='放大笔刷'?1:-1)*Math.ceil(+size.value*.12);size.oninput();updateHover5()}
  else if(n==='剪贴到下层'){if(idx){structure();L[idx].clipped=!L[idx].clipped;render()}}
  else openMenu(n)
 },true)
@@ -2219,7 +2487,7 @@ setInterval(async()=>{let f=folder4;if(!f||busy4||!ready)return;busy4=true
  try{response.result=command(q.args)}catch(e){response.error=e.message}
  let stream=await (await f.getFileHandle('response.json',{create:true})).createWritable();await stream.write(JSON.stringify(response));await stream.close()
  }catch{}finally{busy4=false}},400)
-return {reset,disarm,page,filter,newGuide,guideRow,guides,get x(){return axis[0]*W},get y(){return axis[1]*H},get axis(){return axis},set axis(a){if(Array.isArray(a)&&a.length===2&&a.every(Number.isFinite))axis=a},get rate(){return rate},set rate(n){rate=clamp(n,1,24)},get film(){return film},stop,exit(){reset();disarm();sphere(false);folder4=null}}
+return {preview(l){return fx&&!fx.compare&&fx.layer===l?{...l,c:fx.c}:l},reset,disarm,page,filter,newGuide,guideRow,guides,get x(){return axis[0]*W},get y(){return axis[1]*H},get axis(){return axis},set axis(a){if(Array.isArray(a)&&a.length===2&&a.every(Number.isFinite))axis=a},get rate(){return rate},set rate(n){rate=clamp(n,1,24)},get film(){return film},stop,exit(){reset();disarm();sphere(false);folder4=null}}
 })();
 
 async function embedded4(file){

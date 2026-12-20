@@ -1,4 +1,4 @@
-# Mica Studio · iPad 0.3.0
+# Mica Studio · iPad 0.4.1
 
 1. 在 Mac 上完整解压，保留 app.html 和 iPad 文件夹的相对位置。安装 Xcode，打开 iPad/Mica.xcodeproj。
 2. 在 Xcode 设置的 Accounts 中登录 Apple 账号。选中 Mica target，进入 Signing & Capabilities，启用自动签名，选择自己的 Personal Team。如果标识已被占用，改成唯一的 Bundle Identifier，之后保持不变。
@@ -10,3 +10,5 @@
 仅检查编译时，在 iPad 文件夹打开终端，运行以下命令。模拟器构建不能直接装到真机。
 
     xcodebuild -project Mica.xcodeproj -scheme Mica -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+
+支持悬停的 iPad 和 Apple Pencil 可在接触前预览笔尖。设置中可切换悬停笔尖预览，倾角需要系统提供相应数据。

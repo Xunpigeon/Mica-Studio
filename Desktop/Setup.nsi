@@ -4,17 +4,17 @@ ManifestDPIAware true
 !include "MUI2.nsh"
 !define APP "Mica Studio"
 !define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\MicaStudio"
-Name "Mica Studio 0.4.0"
-OutFile "..\dist\MicaStudio-Setup-0.4.0-x64.exe"
+Name "Mica Studio 0.4.1"
+OutFile "..\dist\MicaStudio-Setup-0.4.1-x64.exe"
 InstallDir "$LOCALAPPDATA\Programs\Mica Studio"
 InstallDirRegKey HKCU "${KEY}" "InstallLocation"
 SetCompressor /SOLID lzma
 SetCompressorDictSize 32
-VIProductVersion "0.4.0.0"
+VIProductVersion "0.4.1.0"
 VIAddVersionKey "ProductName" "Mica Studio"
 VIAddVersionKey "FileDescription" "Mica Studio Installer"
 VIAddVersionKey "CompanyName" "Xunpigeon"
-VIAddVersionKey "FileVersion" "0.4.0"
+VIAddVersionKey "FileVersion" "0.4.1"
 VIAddVersionKey "LegalCopyright" "© Xunpigeon"
 !define MUI_ICON "Mica.ico"
 !define MUI_UNICON "Mica.ico"
@@ -38,7 +38,7 @@ Section "Mica Studio 主程序及开始菜单" Core
  WriteUninstaller "$INSTDIR\Uninstall-Mica.exe"
  CreateShortcut "$SMPROGRAMS\Mica Studio.lnk" "$INSTDIR\MicaStudio.exe" "" "$INSTDIR\MicaStudio.exe" 0
  WriteRegStr HKCU "${KEY}" "DisplayName" "Mica Studio"
- WriteRegStr HKCU "${KEY}" "DisplayVersion" "0.4.0"
+ WriteRegStr HKCU "${KEY}" "DisplayVersion" "0.4.1"
  WriteRegStr HKCU "${KEY}" "Publisher" "Xunpigeon"
  WriteRegStr HKCU "${KEY}" "InstallLocation" "$INSTDIR"
  WriteRegStr HKCU "${KEY}" "UninstallString" '"$INSTDIR\Uninstall-Mica.exe"'

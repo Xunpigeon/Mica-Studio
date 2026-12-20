@@ -60,10 +60,24 @@ final class Studio: UIViewController, WKNavigationDelegate, UIPencilInteractionD
             page.topAnchor.constraint(equalTo: safe.topAnchor),
             page.bottomAnchor.constraint(equalTo: safe.bottomAnchor)
         ])
+        let hover = UIHoverGestureRecognizer(target: self, action: #selector(pencilHover(_:)))
+        hover.allowedTouchTypes = [NSNumber(value: UITouch.TouchType.pencil.rawValue)]
+        hover.cancelsTouchesInView = false
+        page.addGestureRecognizer(hover)
         let pencil = UIPencilInteraction()
         pencil.delegate = self
         view.addInteraction(pencil)
         page.loadFileURL(editor, allowingReadAccessTo: editor)
+    }
+    @objc private func pencilHover(_ sender: UIHoverGestureRecognizer) {
+        let active = sender.state == .began || sender.state == .changed
+        let pt = active ? sender.location(in: page) : CGPoint(x: -1, y: -1)
+        var altitude: CGFloat = 0, azimuth: CGFloat = 0
+        if #available(iOS 16.4, *), active {
+            altitude = sender.altitudeAngle
+            azimuth = sender.azimuthAngle(in: page)
+        }
+        page.evaluateJavaScript("window.micaPencilHover?.(\(pt.x),\(pt.y),\(altitude),\(azimuth))")
     }
     func pencilInteractionDidTap(_ interaction: UIPencilInteraction) {
         switch UIPencilInteraction.preferredTapAction {
