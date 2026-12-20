@@ -27,4 +27,6 @@ s=re.sub(r"if\(!unlocked\)\{btn\('动态色彩与笔尖参数.*?;return\}","",s)
 s=re.sub(r"panel.dataset.page=k;if\(k==='关注解锁'.*?;","panel.dataset.page=k;",s)
 s=s.replace('保存与解锁','保存与导入').replace('关注当前 Toy 发布者后重新验证，可用笔刷库、导入、动态笔尖、木偶和动画辅助。','在笔刷库中导入本地笔尖，或左滑复制已有笔刷。').replace('当前浏览器','当前设备').replace("'高级功能'","'导入笔刷'")
 assert not any(x in s for x in ('关注','getAuthorRelation','validateFan','needCheck'))
+from tea.integrate import integrate
+s=integrate(s)
 (root/'app.html').write_text(s,encoding='utf8')

@@ -1,0 +1,17 @@
+[Unit]
+Description=Mica collaborative drawing
+After=network.target
+[Service]
+DynamicUser=yes
+StateDirectory=mica-tea
+WorkingDirectory=/var/lib/mica-tea
+ExecStart=/usr/bin/python3 -B /opt/mica-tea/server.py
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+MemoryMax=270M
+CPUQuota=65%
+[Install]
+WantedBy=multi-user.target

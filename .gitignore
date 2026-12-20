@@ -8,3 +8,9 @@ dist/
 *.jks
 Android/assets/
 Mac/dist/
+
+__pycache__/
+*.gz
+*.db*
+xcuserdata/
+DerivedData/
