@@ -1,5 +1,5 @@
 # Mica Studio
-Windows x64 绘画客户端、单文件 Web 编辑器与官网。0.4.2 预览版。[插件、MCP 和快捷键使用说明](plugins/README.md)。构建官网需在 make_app.py 后运行 python build_online.py。iPad 编译见 [iPad/README.md](iPad/README.md)，协作部署和测试见 [tea/README.md](tea/README.md)。
+Windows x64 绘画客户端、单文件 Web 编辑器与官网。0.4.3 预览版。[插件、MCP 和快捷键使用说明](plugins/README.md)。构建官网需在 make_app.py 后运行 python build_online.py。iPad 编译见 [iPad/README.md](iPad/README.md)，协作部署和测试见 [tea/README.md](tea/README.md)。
 
 ## 同步开发
 直接编辑根目录 index.html。浏览器可直接打开该文件。运行 python make_app.py 生成独立端 app.html，然后重新编译 Windows、Android 或 Mac 应用。site/ 只存放官网和界面截图。不要把用户草稿、服务器配置或凭据加入仓库。
